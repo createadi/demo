@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "global31"
+  description: "Deploys to staging branch"
+  annotations:
+    backstage.io/docker-image: "https://docker.io/global31"
+    platform/hardware-profile: "Medium (CPULimit=2000m, CPU= 1600m, MemoryLimit= 2400Mi, Memory= 2000Mi)"
+    platform/hpa-config: "low (min= 1, max= 2)"
+spec:
+  type: "backend"
+  owner: "aditya@gmail.com"
+  lifecycle: experimental
